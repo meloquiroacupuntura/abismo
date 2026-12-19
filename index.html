@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Abismo — Sobrevivência Cooperativa 3D</title>
+    <meta
+      name="description"
+      content="Jogo multiplayer online cooperativo 3D com dois mapas desbloqueáveis, relíquias equipáveis, pactos de dificuldade, sinergias de armas e chefes colossais."
+    />
+    <meta property="og:title" content="Abismo — Sobrevivência Cooperativa 3D" />
+    <meta
+      property="og:description"
+      content="Sobreviva a hordas sombrias em 3D realista, equipe asas rúnicas, abra baús míticos e derrote os chefes do Abismo online com amigos ou solo."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      /**
+       * ============================================================================
+       * CONFIGURAÇÃO DO FIREBASE REALTIME DATABASE (SDK v10 via CDN)
+       * ============================================================================
+       * Para habilitar o Multiplayer Online em tempo real, substitua os valores
+       * abaixo pelas credenciais do seu projeto Firebase (Console > Configurações
+       * do Projeto > Seus apps > Web) com o Realtime Database ativado.
+       *
+       * Você também pode preencher diretamente em `src/firebaseConfig.ts`.
+       * Se deixado vazio/padrão, o jogo inicia automaticamente em Modo Solo Local.
+       */
+      window.FIREBASE_CONFIG = {
+        apiKey: "",
+        authDomain: "",
+        databaseURL: "",
+        projectId: "",
+        storageBucket: "",
+        messagingSenderId: "",
+        appId: ""
+      };
+    </script>
+  </head>
+  <body class="bg-[#090b0f] text-[#eef2ed] overflow-hidden select-none antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

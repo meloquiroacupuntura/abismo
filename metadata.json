@@ -1,0 +1,6 @@
+{
+  "name": "Clareira do Abismo",
+  "description": "Jogo multiplayer online cooperativo no estilo Bullet Heaven com evolução de armas, hordas progressivas, altares de cura e chefe final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
